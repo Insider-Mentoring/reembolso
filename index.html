@@ -453,8 +453,8 @@ button.event-chip{border:none;font-family:inherit;text-align:left;cursor:pointer
 
     <div class="slabel">Tipo</div>
     <div class="tipo-grid">
-      <button class="tipo-btn sel" id="btn-transp" onclick="setTipo('transporte')"><svg class="icon" style="width:16px;height:16px"><use href="#i-car"/></svg> Transporte</button>
-      <button class="tipo-btn" id="btn-alim" onclick="setTipo('alimentacao')"><svg class="icon" style="width:16px;height:16px"><use href="#i-fork"/></svg> Alimentação</button>
+      <button class="tipo-btn sel" id="btn-alim" onclick="setTipo('alimentacao')"><svg class="icon" style="width:16px;height:16px"><use href="#i-fork"/></svg> Alimentação</button>
+      <button class="tipo-btn" id="btn-transp" onclick="setTipo('transporte')"><svg class="icon" style="width:16px;height:16px"><use href="#i-car"/></svg> Transporte</button>
     </div>
 
     <div class="card" style="margin-top:8px;margin-bottom:4px">
@@ -677,7 +677,7 @@ const ME={nome:'',cnpj:'',email:'',tel:'',end:'',banco:'',cod:'',ag:'',conta:''}
 
 // ─── ESTADO ───────────────────────────────────────────────────
 let S={eventos:[],despesas:[],notaCounter:0,eventoAtivo:''};
-let tipo='transporte';
+let tipo='alimentacao';
 let nfLink='';
 let attachs=[];
 // Contador de comprovantes ainda em processamento (correção EXIF/FileReader são
@@ -5205,7 +5205,7 @@ function initApp(){
   renderEventos();
   renderEventoAtivo();
   document.getElementById('data').value=todayStr();
-  setTipo('transporte');
+  setTipo('alimentacao');
   diaAtivo=1;
   calcularDiaAuto();
   atualizarDesc();
@@ -5498,8 +5498,8 @@ initGoogle();
 
     <div class="slabel" style="margin-top:0">Tipo</div>
     <div class="tipo-grid">
-      <button class="tipo-btn" id="edit-btn-transp" onclick="setEditTipo('transporte')"><svg class="icon" style="width:16px;height:16px"><use href="#i-car"/></svg> Transporte</button>
       <button class="tipo-btn" id="edit-btn-alim" onclick="setEditTipo('alimentacao')"><svg class="icon" style="width:16px;height:16px"><use href="#i-fork"/></svg> Alimentação</button>
+      <button class="tipo-btn" id="edit-btn-transp" onclick="setEditTipo('transporte')"><svg class="icon" style="width:16px;height:16px"><use href="#i-car"/></svg> Transporte</button>
     </div>
 
     <!-- Dia calculado automaticamente pela data, igual na tela de lançar --
